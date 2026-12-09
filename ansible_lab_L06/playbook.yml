@@ -1,0 +1,13 @@
+---
+- name: Configure Nginx virtual hosts
+  hosts: webservers
+  become: true
+
+  vars:
+    sites:
+      - domain: etis.com
+      - domain: fizfak.com
+      - domain: mehmat.ru
+
+  roles:
+    - nginx-vhosts
