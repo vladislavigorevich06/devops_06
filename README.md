@@ -19,7 +19,7 @@
 ### 1. Запуск плейбука
 
 Выполнена команда:
-```bash
+
 ansible-playbook -i inventory.ini playbook.yml -K
 В ходе выполнения роль установила Nginx, создала папки /var/www/etis.com, /var/www/fizfak.com, /var/www/mehmat.ru, сгенерировала конфиги в /etc/nginx/conf.d/ и запустила обработчик restart nginx.
 
