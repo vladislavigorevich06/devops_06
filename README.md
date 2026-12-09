@@ -1,4 +1,4 @@
-```markdown
+
 # Лабораторная работа №6: Ansible Roles & Nginx Vhosts
 
 ## Цель работы
@@ -52,6 +52,8 @@ ansible-playbook -i inventory.ini playbook.yml -K
 > ```text
 > localhost : ok=7 changed=4 unreachable=0 failed=0 skipped=0 rescued=0 ignored=0
 > ```
+ <img width="974" height="347" alt="image" src="https://github.com/user-attachments/assets/7efc5ade-8586-4b57-a67f-eccb8790dbf9" />
+
 
 ### 2. Проверка виртуальных хостов
 
@@ -64,6 +66,7 @@ curl localhost -H 'Host: mehmat.ru'
 ```
 
 Сервер успешно возвращает разные страницы в зависимости от переданного заголовка.
+<img width="974" height="615" alt="image" src="https://github.com/user-attachments/assets/76369750-1837-4362-bf15-35dafd6550d3" />
 
 ---
 
