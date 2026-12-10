@@ -66,7 +66,8 @@ curl localhost -H 'Host: mehmat.ru'
 ```
 
 Сервер успешно возвращает разные страницы в зависимости от переданного заголовка.
-<img width="974" height="615" alt="image" src="https://github.com/user-attachments/assets/76369750-1837-4362-bf15-35dafd6550d3" />
+<img width="687" height="598" alt="image" src="https://github.com/user-attachments/assets/76f16522-cc71-4264-95e2-cac3fedd4d75" />
+
 
 ---
 
